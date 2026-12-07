@@ -1,0 +1,19 @@
+{%- comment -%} A grid of cards. Pass items=site.data.<file>. Each item: title, creator (or author), year, cover, series. {%- endcomment -%}
+<div class="shelf-grid library-grid">
+{%- for b in include.items %}
+  <div class="shelf-card">
+    <div class="shelf-card-image">
+      {%- if b.cover %}
+      <img{% if b.wide %} class="wide"{% endif %} src="{{ b.cover | relative_url }}" alt="{% if b.director %}Poster for{% else %}Cover of{% endif %} {{ b.title | escape }}" loading="lazy">
+      {%- else %}
+      <div class="shelf-card-image-placeholder">No cover</div>
+      {%- endif %}
+    </div>
+    <div class="shelf-card-content">
+      <h3 class="shelf-card-title">{{ b.title }}</h3>
+      <p class="shelf-card-author">{{ b.author | default: b.director }}</p>
+      <p class="shelf-card-year">{{ b.year }}{% if b.series %} · series{% endif %}</p>
+    </div>
+  </div>
+{%- endfor %}
+</div>

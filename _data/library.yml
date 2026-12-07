@@ -1,0 +1,72 @@
+# Books that struck me. Series are one entry. Edit freely.
+- { title: "Einstein’s Dreams", author: "Alan Lightman", year: "1992", cover: "/assets/images/library/einstein.jpg" }
+- { title: "Inventing the Renaissance", author: "Ada Palmer", year: "2025", cover: "/assets/images/library/renaissance.jpg" }
+- { title: "The Hundred Secret Senses", author: "Amy Tan", year: "1995", cover: "/assets/images/library/senses.jpg" }
+- { title: "The Dark Tower", author: "Stephen King", year: "1982–2012", series: true, cover: "/assets/images/library/darktower.jpg" }
+- { title: "Ficciones", author: "Jorge Luis Borges", year: "1944", cover: "/assets/images/library/ficciones.jpg" }
+- { title: "The Piano Tuner", author: "Daniel Mason", year: "2002", cover: "/assets/images/library/pianotuner.jpg" }
+- { title: "Vorkosigan Saga", author: "Lois McMaster Bujold", year: "1986–2018", series: true, cover: "/assets/images/library/vorkosigan.jpg" }
+- { title: "Discworld", author: "Terry Pratchett", year: "1983–2015", series: true, cover: "/assets/images/library/discworld.jpg" }
+- { title: "Chrestomanci", author: "Diana Wynne Jones", year: "1977–2006", series: true, cover: "/assets/images/library/chrestomanci.jpg" }
+- { title: "A Tale of Time City", author: "Diana Wynne Jones", year: "1987", cover: "/assets/images/library/timecity.jpg" }
+- { title: "Homeward Bounders", author: "Diana Wynne Jones", year: "1981", cover: "/assets/images/library/bounders.jpg" }
+- { title: "The Masquerade (The Traitor Baru Cormorant)", author: "Seth Dickinson", year: "2015–", series: true, cover: "/assets/images/library/baru.jpg" }
+- { title: "The Soul of a New Machine", author: "Tracy Kidder", year: "1981", cover: "/assets/images/library/soul.jpg" }
+- { title: "The Count of Monte Cristo", author: "Alexandre Dumas", year: "1844", cover: "/assets/images/library/montecristo.jpg" }
+- { title: "Wuthering Heights", author: "Emily Brontë", year: "1847", cover: "/assets/images/library/wuthering.jpg" }
+- { title: "Children of the Arbat", author: "Anatoly Rybakov", year: "1987", series: true, cover: "/assets/images/library/arbat.jpg" }
+- { title: "Shōgun", author: "James Clavell", year: "1975", cover: "/assets/images/library/shogun.jpg" }
+- { title: "House of Leaves", author: "Mark Z. Danielewski", year: "2000", cover: "/assets/images/library/leaves.jpg" }
+- { title: "The Culture", author: "Iain M. Banks", year: "1987–2012", series: true, cover: "/assets/images/library/culture.jpg" }
+- { title: "The Crow Road", author: "Iain Banks", year: "1992", cover: "/assets/images/library/crowroad.jpg" }
+- { title: "Accelerando", author: "Charles Stross", year: "2005", cover: "/assets/images/library/accelerando.jpg" }
+- { title: "Blindsight", author: "Peter Watts", year: "2006", cover: "/assets/images/library/blindsight.jpg" }
+- { title: "The Explosion Chronicles", author: "Yan Lianke", year: "2013", cover: "/assets/images/library/explosion.jpg" }
+- { title: "Stories of Your Life and Others", author: "Ted Chiang", year: "2002", cover: "/assets/images/library/stories.jpg" }
+- { title: "Exhalation", author: "Ted Chiang", year: "2019", cover: "/assets/images/library/exhalations.jpg" }
+- { title: "The Silk Roads: A New History of the World", author: "Peter Frankopan", year: "2015", cover: "/assets/images/library/silkroads.jpg" }
+- { title: "Anna Karenina", author: "Leo Tolstoy", year: "1878", cover: "/assets/images/library/karenina.jpg" }
+- { title: "On the Road", author: "Jack Kerouac", year: "1957", cover: "/assets/images/library/ontheroad.jpg" }
+- { title: "The Keys to the Kingdom (Mister Monday)", author: "Garth Nix", year: "2003–2010", series: true, cover: "/assets/images/library/keys.jpg" }
+- { title: "The Abhorsen Trilogy (Old Kingdom)", author: "Garth Nix", year: "1995–2021", series: true, cover: "/assets/images/library/abhorsen.jpg" }
+- { title: "Earthsea", author: "Ursula K. Le Guin", year: "1968–2001", series: true, cover: "/assets/images/library/earthsea.jpg" }
+- { title: "The Power Broker", author: "Robert A. Caro", year: "1974", cover: "/assets/images/library/powerbroker.jpg" }
+- { title: "Seeing Like a State", author: "James C. Scott", year: "1998", cover: "/assets/images/library/seeing.jpg" }
+- { title: "Prison Notebooks", author: "Antonio Gramsci", year: "1947", cover: "/assets/images/library/gramsci.jpg" }
+- { title: "Jeeves", author: "P. G. Wodehouse", year: "1915–1974", series: true, cover: "/assets/images/library/jeeves.jpg" }
+- { title: "Mila 18", author: "Leon Uris", year: "1961", cover: "/assets/images/library/mila18.jpg" }
+- { title: "Blood, Sweat, and Pixels", author: "Jason Schreier", year: "2017", cover: "/assets/images/library/pixels.jpg" }
+- { title: "Masters of Doom", author: "David Kushner", year: "2003", cover: "/assets/images/library/doom.jpg" }
+- { title: "The Making of Prince of Persia", author: "Jordan Mechner", year: "2012", cover: "/assets/images/library/mechner.jpg" }
+- { title: "A Fire Upon the Deep", author: "Vernor Vinge", year: "1992", cover: "/assets/images/library/fire.jpg" }
+- { title: "His Dark Materials", author: "Philip Pullman", year: "1995–2000", series: true, cover: "/assets/images/library/hdm.jpg" }
+- { title: "Daemon Voices", author: "Philip Pullman", year: "2017", cover: "/assets/images/library/daemonvoices.jpg" }
+- { title: "Ra", author: "qntm", year: "2011", cover: "/assets/images/library/ra.jpg" }
+- { title: "No Longer Human", author: "Osamu Dazai", year: "1948", cover: "/assets/images/library/nolongerhuman.jpg" }
+- { title: "Craft Sequence", author: "Max Gladstone", year: "2012–2016", series: true, cover: "/assets/images/library/craftsequence.jpg" }
+- { title: "Craft Wars", author: "Max Gladstone", year: "2017–", series: true, cover: "/assets/images/library/craftwars.jpg" }
+- { title: "Solaris", author: "Stanisław Lem", year: "1961", cover: "/assets/images/library/solaris.jpg" }
+- { title: "The Ministry for the Future", author: "Kim Stanley Robinson", year: "2020", cover: "/assets/images/library/ministry.jpg" }
+- { title: "Invisible Cities", author: "Italo Calvino", year: "1972", cover: "/assets/images/library/cities.jpg" }
+- { title: "The Master and Margarita", author: "Mikhail Bulgakov", year: "1967", cover: "/assets/images/library/master.jpg" }
+- { title: "Gödel, Escher, Bach", author: "Douglas R. Hofstadter", year: "1979", cover: "/assets/images/library/geb.jpg" }
+- { title: "Kicking Away the Ladder", author: "Ha-Joon Chang", year: "2002", cover: "/assets/images/library/ladder.jpg" }
+- { title: "Thinking, Fast and Slow", author: "Daniel Kahneman", year: "2011", cover: "/assets/images/library/tfs.jpg" }
+- { title: "Why Nations Fail", author: "Daron Acemoglu and James A. Robinson", year: "2012", cover: "/assets/images/library/nations.jpg" }
+- { title: "Jonathan Strange & Mr Norrell", author: "Susanna Clarke", year: "2004", cover: "/assets/images/library/jsmn.jpg" }
+- { title: "Hackers: Heroes of the Computer Revolution", author: "Steven Levy", year: "1984", cover: "/assets/images/library/hackers.jpg" }
+- { title: "Musashi", author: "Eiji Yoshikawa", year: "1935", cover: "/assets/images/library/musashi.jpg" }
+- { title: "A Pattern Language", author: "Christopher Alexander", year: "1977", cover: "/assets/images/library/pattern.jpg" }
+- { title: "The One-Straw Revolution", author: "Masanobu Fukuoka", year: "1975", cover: "/assets/images/library/straw.jpg" }
+- { title: "Cloud Atlas", author: "David Mitchell", year: "2004", cover: "/assets/images/library/cloud.jpg" }
+- { title: "Press Reset", author: "Jason Schreier", year: "2021", cover: "/assets/images/library/pressreset.jpg" }
+- { title: "Game Over", author: "David Sheff", year: "1993", cover: "/assets/images/library/gameover.jpg" }
+- { title: "Timeline", author: "Michael Crichton", year: "1999", cover: "/assets/images/library/timeline.jpg" }
+- { title: "The Ghost from the Grand Banks", author: "Arthur C. Clarke", year: "1990", cover: "/assets/images/library/ghost.jpg" }
+- { title: "Poetry Notebook", author: "Clive James", year: "2014", cover: "/assets/images/library/poetry.jpg" }
+- { title: "Hyperion", author: "Dan Simmons", year: "1989", cover: "/assets/images/library/hyperion.jpg" }
+- { title: "In the Land of Invented Languages", author: "Arika Okrent", year: "2009", cover: "/assets/images/library/invented.jpg" }
+- { title: "Ubik", author: "Philip K. Dick", year: "1969", cover: "/assets/images/library/ubik.jpg" }
+- { title: "Utopia", author: "Thomas More", year: "1516", cover: "/assets/images/library/utopia.jpg" }
+- { title: "The Rule of Four", author: "Ian Caldwell and Dustin Thomason", year: "2004", cover: "/assets/images/library/ruleoffour.jpg" }
+- { title: "The Golden Treasury of English Verse", author: "Francis Turner Palgrave", year: "1861", cover: "/assets/images/library/goldentreasury.jpg" }

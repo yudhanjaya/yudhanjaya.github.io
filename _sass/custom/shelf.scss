@@ -99,3 +99,17 @@
   img { display: block; width: 100%; height: auto; aspect-ratio: 2 / 3; object-fit: cover; border: 0; box-shadow: none; }
 }
 @media (prefers-reduced-motion: reduce) { .cover-strip a { transition: none; &:hover { transform: none; } } }
+
+// Library: the same plates, smaller and not clickable.
+.library-grid {
+  grid-template-columns: repeat(auto-fill, minmax(9.5rem, 1fr));
+  gap: 1.25rem;
+  .shelf-card:hover { transform: none; box-shadow: none; }
+  .shelf-card-content { padding: 0.7rem 0.75rem; }
+  .shelf-card-title { font-size: 0.95rem; }
+  .shelf-card-author { margin-bottom: 0.3rem; font-size: 0.8rem; }
+  .shelf-card-year { margin: 0; font: 400 0.68rem var(--mono); letter-spacing: 0.08em; color: var(--ink-2); }
+}
+
+// Landscape film posters keep their whole frame.
+.library-grid .shelf-card-image img.wide { object-fit: contain; }

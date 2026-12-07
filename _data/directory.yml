@@ -19,3 +19,7 @@
   path: /experiments
   url: /docs/experiments/
   blurb: "Neurocracy, Witness, Watchdog Sri Lanka, Stonegarden."
+- name: Library
+  path: /library
+  url: /library/
+  blurb: "Books that struck me. Borges, Pratchett, Banks, Watts and others."

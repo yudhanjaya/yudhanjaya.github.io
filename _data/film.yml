@@ -1,0 +1,40 @@
+# Films that struck me. Edit freely.
+- { title: "Requiem for a Dream", director: "Darren Aronofsky", year: "2000", cover: "/assets/images/library/film/requiem.jpg" }
+- { title: "Moon", director: "Duncan Jones", year: "2009", cover: "/assets/images/library/film/moon.jpg" }
+- { title: "The Fountain", director: "Darren Aronofsky", year: "2006", cover: "/assets/images/library/film/fountain.jpg" }
+- { title: "Event Horizon", director: "Paul W. S. Anderson", year: "1997", cover: "/assets/images/library/film/eventhorizon.jpg" }
+- { title: "Constantine", director: "Francis Lawrence", year: "2005", cover: "/assets/images/library/film/constantine.jpg" }
+- { title: "Parasite", director: "Bong Joon-ho", year: "2019", cover: "/assets/images/library/film/parasite.jpg" }
+- { title: "The Prestige", director: "Christopher Nolan", year: "2006", cover: "/assets/images/library/film/prestige.jpg" }
+- { title: "Inception", director: "Christopher Nolan", year: "2010", cover: "/assets/images/library/film/inception.jpg" }
+- { title: "I, Robot", director: "Alex Proyas", year: "2004", cover: "/assets/images/library/film/irobot.jpg" }
+- { title: "The Silence of the Lambs", director: "Jonathan Demme", year: "1991", cover: "/assets/images/library/film/silence.jpg" }
+- { title: "Kung Fu Hustle", director: "Stephen Chow", year: "2004", cover: "/assets/images/library/film/kfh.jpg" }
+- { title: "Hero", director: "Zhang Yimou", year: "2002", cover: "/assets/images/library/film/hero.jpg" }
+- { title: "Warrior", director: "Gavin O'Connor", year: "2011", cover: "/assets/images/library/film/warrior.jpg" }
+- { title: "Tai Chi Master", director: "Yuen Woo-ping", year: "1993", cover: "/assets/images/library/film/taichi.jpg" }
+- { title: "John Wick: Chapter 2", director: "Chad Stahelski", year: "2017", cover: "/assets/images/library/film/johnwick2.jpg" }
+- { title: "King Arthur: Legend of the Sword", director: "Guy Ritchie", year: "2017", cover: "/assets/images/library/film/kingarthur.jpg", wide: true }
+- { title: "The Good, the Bad, the Weird", director: "Kim Jee-woon", year: "2008", cover: "/assets/images/library/film/gbw.jpg" }
+- { title: "The Matrix and The Matrix Reloaded", director: "Lana and Lilly Wachowski", year: "1999, 2003", cover: "/assets/images/library/film/matrix.jpg" }
+- { title: "Terminator 2: Judgment Day", director: "James Cameron", year: "1991", cover: "/assets/images/library/film/t2.jpg" }
+- { title: "Night Watch and Day Watch", director: "Timur Bekmambetov", year: "2004, 2006", cover: "/assets/images/library/film/watch.jpg" }
+- { title: "Her", director: "Spike Jonze", year: "2013", cover: "/assets/images/library/film/her.jpg" }
+- { title: "Ghost in the Shell", director: "Mamoru Oshii", year: "1995", cover: "/assets/images/library/film/gits.jpg" }
+- { title: "Eternal Sunshine of the Spotless Mind", director: "Michel Gondry", year: "2004", cover: "/assets/images/library/film/eternal.jpg" }
+- { title: "Solaris", director: "Andrei Tarkovsky", year: "1972", cover: "/assets/images/library/film/solaris.jpg" }
+- { title: "The Martian", director: "Ridley Scott", year: "2015", cover: "/assets/images/library/film/martian.jpg" }
+- { title: "Attack the Block", director: "Joe Cornish", year: "2011", cover: "/assets/images/library/film/attackblock.jpg", wide: true }
+- { title: "Men in Black", director: "Barry Sonnenfeld", year: "1997", cover: "/assets/images/library/film/mib.jpg" }
+- { title: "District 9", director: "Neill Blomkamp", year: "2009", cover: "/assets/images/library/film/district9.jpg" }
+- { title: "Minority Report", director: "Steven Spielberg", year: "2002", cover: "/assets/images/library/film/minority.jpg" }
+- { title: "Upgrade", director: "Leigh Whannell", year: "2018", cover: "/assets/images/library/film/upgrade.jpg" }
+- { title: "Donnie Darko", director: "Richard Kelly", year: "2001", cover: "/assets/images/library/film/donnie.jpg" }
+- { title: "Paprika", director: "Satoshi Kon", year: "2006", cover: "/assets/images/library/film/paprika.jpg" }
+- { title: "Predestination", director: "Michael and Peter Spierig", year: "2014", cover: "/assets/images/library/film/predestination.jpg" }
+- { title: "Gattaca", director: "Andrew Niccol", year: "1997", cover: "/assets/images/library/film/gattaca.jpg" }
+- { title: "Sunshine", director: "Danny Boyle", year: "2007", cover: "/assets/images/library/film/sunshine.jpg", wide: true }
+- { title: "A.I. Artificial Intelligence", director: "Steven Spielberg", year: "2001", cover: "/assets/images/library/film/ai.jpg" }
+- { title: "V for Vendetta", director: "James McTeigue", year: "2005", cover: "/assets/images/library/film/vforvendetta.jpg" }
+- { title: "A Scanner Darkly", director: "Richard Linklater", year: "2006", cover: "/assets/images/library/film/scanner.jpg" }
+- { title: "Primer", director: "Shane Carruth", year: "2004", cover: "/assets/images/library/film/primer.jpg" }
